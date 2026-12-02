@@ -23,5 +23,13 @@
 		// Enable image optimization
 		// see https://opennext.js.org/cloudflare/howtos/image
 		"binding": "IMAGES"
-	}
+	},
+	"d1_databases": [
+		{
+			"binding": "manager_rentals_db",
+			"database_name": "manager-rentals-db",
+			"database_id": "a57680ec-f5ed-467f-a28d-262a208560a5",
+			"remote": true
+		}
+	]
 }
